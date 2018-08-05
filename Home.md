@@ -1,4 +1,4 @@
-Welcome to the campout wiki!
+Welcome to the Campout proposal!
 
 * [MVP List](../wiki/schema)
 * [Database Schema](../wiki/Database-Schema)
