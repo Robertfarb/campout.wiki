@@ -1,3 +1,4 @@
 Welcome to the campout wiki!
 
-[I'm a relative reference to a repository file](../wiki/schema)
+[MVP List](../wiki/schema)
+[Schema](../wiki/schema)
