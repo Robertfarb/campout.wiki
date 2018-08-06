@@ -23,4 +23,4 @@
   * `POST /api/reviews/` - create a review
   * `GET /api/reviews/:id` - fetch a review
   * `DELETE /api/reviews/:id` - delete a review
-  * `PATCH /api/reviews/:id` - update a booking
+  * `PATCH /api/reviews/:id/edit` - update a booking
