@@ -1,6 +1,6 @@
 Welcome to the Campout proposal!
 
-[Campout Live Demo!](www.hipcamp.com)
+[Campout Live Demo!](http://www.hipcamp.com)
 
 * [MVP List](../wiki/MVP-List)
 * [Database Schema](../wiki/Database-Schema)
