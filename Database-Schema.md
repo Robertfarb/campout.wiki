@@ -14,8 +14,8 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on session_token, unique: true
+* index on `id, unique: true`
+* index on `session_token, unique: true`
 
 # `listings`
 | column name       | data type    | details                        |
@@ -40,7 +40,8 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* foreign key host_id references `uesrs` table
+* `host_id` references `users`
+* index on `host_id`
 
 # `activities`
 | column name       | data type    | details                        |
@@ -56,8 +57,8 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on host_id, unique: true, foreign_key references `users` table
+* index on `id, host_id, unique: true`
+* `host_id` references `users`
 
 # `listing_activities`
 | column name       | data type    | details                        |
@@ -68,10 +69,9 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on [listing_id, activity_id] unique: true, foreign_key
-* foreign_key listing_id references `listings` table
-* foreign_key activity_id references `activities` table
+* index on `[id, listing_id, activity_id], unique: true`
+* `listing_id` references `listings`
+* `activity_id` references `activities`
 
 
 # `listing_photos`
@@ -83,8 +83,8 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on listing_id, unique: true, foreign_key references `listings` table
+* index on `[id, listing_id], unique: true`
+* `listing_id` references `listings`
 
 # `bookings`
 | column name       | data type    | details                        |
@@ -99,9 +99,9 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on guest_id, unique: true, foreign_key references `users` table
-* index on listing_id, unique: true, foreign_key references `listings` table
+* index on `[id, guest_id, listing_id], unique: true`
+* `guest_id` references `users`
+* `listing_id`, references `listings`
 
 # `reviews`
 | column name       | data type    | details                        |
@@ -113,6 +113,6 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on id, unique: true
-* index on user_id, unique: true, foreign_key references `users` table
-* index on listing_id, listing_id, unique: true, foreign_key references `listings` table
+* index on `[id, user_id, listing_id], unique: true`
+* `user_id` references `users` table
+* `listing_id` references `listings`
