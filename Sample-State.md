@@ -5,7 +5,6 @@
       1: {
         id: 1,
         username: 'robfarb',
-        avatarUrl: './profile/img.jpg',
         firstName: 'robert',
         lastName: 'farb',
         email: 'farb.robert@gmail.com',
@@ -15,7 +14,6 @@
       2: {
         id: 1,
         username: 'sampleuser',
-        avatarUrl: './profile/img2.jpg',
         firstName: 'bob',
         lastName: 'smith',
         email: 'farb.robert@gmail.com',
@@ -28,7 +26,6 @@
         title: 'Garden by the Sea',
         hostId: './profile/img.jpg',
         description: 'Pitch your tent in a pretty private flower garden in a charming coastal town less than an hour from San Francisco.',
-        iconUrl: './images/gbysea.jpg',
         priceDaily: 50,
         address: '123 Sandy Coast Dr. Bolinas, CA 94103',
         lat: 19.96233,
