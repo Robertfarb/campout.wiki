@@ -4,7 +4,6 @@
 |-------------------|--------------|--------------------------------|
 | `id`              | integer      | primary key, not null, indexed |
 | `username`        | string       | not null, indexed              |
-| `avatar_url`      | string       | not null                       |
 | `first_name`      | string       | not null                       |
 | `last_name`       | string       | not null                       |
 | `email`           | string       | not null, unique, indexed      |
@@ -24,7 +23,6 @@
 | `title`           | string       | not null                       |
 | `host_id`         | string       | not null, indexed, foreign key | 
 | `description`     | text         | not null                       |
-| `icon_url`        | string       | not null                       |
 | `address`         | string       | not null                       |
 | `long`            | float        | not null                       |
 | `lat`             | float        | not null                       |
@@ -79,7 +77,6 @@
 |-------------------|--------------|--------------------------------|
 | `id`              | integer      | primary key, not null, indexed |
 | `listing_id`      | integer      | not null, foreign_key, indexed |
-| `img_url`         | string       | not null                       |
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
