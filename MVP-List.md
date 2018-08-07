@@ -26,7 +26,7 @@ Campout, a HipCamp clone, is fullstack web application allowing users search for
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-### 6. Search (8/18/18 ## # time: 2 days)
+### 6. Search (8/18/18 time: 2 days)
   * Users can search for campsites based on location via the search bar
   * Users can click buttons on the home page to search for campsites filtered by amenities
   * Adequate styling
