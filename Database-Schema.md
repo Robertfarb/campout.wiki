@@ -55,8 +55,7 @@
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
-* index on `id, host_id, unique: true`
-* `host_id` references `users`
+* index on `id, unique: true`
 
 # `listing_activities`
 | column name       | data type    | details                        |
