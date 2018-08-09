@@ -21,7 +21,7 @@
 |-------------------|--------------|--------------------------------|
 | `id`              | integer      | primary key, not null, indexed |
 | `title`           | string       | not null                       |
-| `host_id`         | string       | not null, indexed, foreign key | 
+| `host_id`         | integer      | not null, indexed, foreign key | 
 | `description`     | text         | not null                       |
 | `address`         | string       | not null                       |
 | `long`            | float        | not null                       |
