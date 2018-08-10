@@ -52,23 +52,12 @@
 | `climbing`        | string       | not null                       |
 | `surfing`         | string       | not null                       |
 | `skiing`          | string       | not null                       |
+| `listing_id`      | integer      | not null                       |
 | `created_at`      | datetime     | not null                       |
 | `updated_at`      | datetime     | not null                       |
 
 * index on `id, unique: true`
-
-# `listing_activities`
-| column name       | data type    | details                        |
-|-------------------|--------------|--------------------------------|
-| `id`              | integer      | primary key, not null, indexed |
-| `listing_id`      | integer      | not null, foreign_key, indexed |
-| `activity_id`     | integer      | not null, foreign_key, indexed |
-| `created_at`      | datetime     | not null                       |
-| `updated_at`      | datetime     | not null                       |
-
-* index on `[id, listing_id, activity_id], unique: true`
 * `listing_id` references `listings`
-* `activity_id` references `activities`
 
 
 # `listing_photos`
