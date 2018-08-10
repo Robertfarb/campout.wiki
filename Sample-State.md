@@ -41,7 +41,7 @@
         listingPhotoIds: [1, 2, 6, 5],
         listingBookingIds: [1, 3, 5, 7],
         listingReviewIds: [1, 2, 3, 4, 5],
-        listingActivityIds: [5, 6, 7, 8, 9]
+        listingActivities: ['hiking', 'biking', 'swimming', 'climbing']
       }
     },
     bookings: {
