@@ -11,18 +11,18 @@ Campout, a HipCamp clone, is fullstack web application allowing users search for
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-### 4. Reviews (8/14/18 time: 2 days)
+### 4. Bookings (8/16/18 time: 2 days)
+  * Logged in Users can book a listing for certain dates
+  * Logged in Users can cancel their booking
+  * Logged in Users can view their past / upcoming bookings
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
+### 5. Reviews (8/14/18 time: 2 days)
   * Logged in Users can create reviews on a listing
   * Users can read reviews on a listing
   * Logged in Users can update their reviews
   * Logged in Users can delete their reviews
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
-### 5. Bookings (8/16/18 time: 2 days)
-  * Logged in Users can book a listing for certain dates
-  * Logged in Users can cancel their booking
-  * Logged in Users can view their past / upcoming bookings
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
