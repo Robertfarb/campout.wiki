@@ -38,10 +38,7 @@
         hasShowers: false,
         checkinAfter: '3 PM',
         checkoutBefore: '12 PM',
-        listingPhotoIds: [1, 2, 6, 5],
-        listingBookingIds: [1, 3, 5, 7],
-        listingReviewIds: [1, 2, 3, 4, 5],
-        listingActivities: ['hiking', 'biking', 'swimming', 'climbing']
+        listingIcon: "/rails/active_storage/blob_goeshere"
       }
     },
     bookings: {
